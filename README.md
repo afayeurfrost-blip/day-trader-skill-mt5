@@ -27,8 +27,12 @@ an order on its own. Paper trading is the default.
 >
 > ```
 > /plugin marketplace add afayeurfrost-blip/day-trader-skill
-> /plugin install day-trader-skill@day-trader-skill
+> /plugin install day-trader-skill@day-trader-skill-mt5
 > ```
+>
+> The marketplace is called `day-trader-skill-mt5`, so it does not clash
+> with the original's. Remove the original first if you had it
+> (`/plugin marketplace remove day-trader-skill`): the plugin names are the same.
 >
 > or copy the folders:
 > `git clone https://github.com/afayeurfrost-blip/day-trader-skill.git`,

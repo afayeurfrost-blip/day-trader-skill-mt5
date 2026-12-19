@@ -65,7 +65,7 @@ class Repo(unittest.TestCase):
         self.assertEqual(plugin["description"], ABOUT)
         with open(os.path.join(ROOT, ".claude-plugin", "marketplace.json")) as fh:
             market = json.load(fh)
-        self.assertEqual(market["name"], "day-trader-skill")
+        self.assertEqual(market["name"], "day-trader-skill-mt5")  # this copy's own marketplace name
         self.assertEqual(market["plugins"][0]["name"], "day-trader-skill")
 
     def test_readme_carries_the_reel_copy(self):
